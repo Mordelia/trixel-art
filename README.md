@@ -1,5 +1,11 @@
 # Triangle Pixelate
 
+> **Archived.** This project continues as [mosaic-art](https://github.com/Mordelia/mosaic-art),
+> which merges it with [voronoi-art](https://github.com/Mordelia/voronoi-art). The same triangles,
+> plus hexagons, squares and Voronoi cells, SVG output, and 350 to 1300 times faster on the sample
+> photo. Equivalent command: `mosaic-art triangles input.jpg output.png -s 20`.
+> The code below stays as it was; its history is also kept in mosaic-art under `legacy/trixel-art/`.
+
 This Python tool transforms any image into a mosaic of equilateral triangles, creating a unique geometric effect. Each triangle is colored either by the average color or by the most frequent color in its area.
 
 ## Features
